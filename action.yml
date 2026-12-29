@@ -88,7 +88,7 @@ runs:
   steps:
     - uses: actions/checkout@v4
       with:
-        repository: blazium-engine/export-blazium-game
+        repository: blazium-games/export-blazium-game
         fetch-depth: 0
         path: export-blazium-game
     - name: Copy deploy scripts
@@ -151,7 +151,7 @@ runs:
           echo "platform-extension=.html" >> $GITHUB_ENV
           echo "platform-type=web" >> $GITHUB_ENV
         fi
-    - uses: blazium-engine/setup-blazium-engine@master
+    - uses: blazium-games/setup-blazium-engine@master
       name: 🤖 Setup Blazium Engine
       with:
         version: ${{ inputs.blazium-version }}
@@ -415,7 +415,7 @@ runs:
     - uses: actions/checkout@v4
       if: inputs.steam-app-id != '' && inputs.store-name == 'steam'
       with:
-        repository: blazium-engine/steamworks
+        repository: blazium-games/steamworks
         path: steamworks
 
     - name: Copy steam dlls
