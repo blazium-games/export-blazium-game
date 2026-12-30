@@ -5,13 +5,13 @@ Reusable Action that build a Blazium game. These actions build and sign the game
 Sample usage:
 ```yml
 - name: Build Game Linux
-  uses: blazium-engine/export-blazium-game@master
+  uses: blazium-games/export-blazium-game@master
   with:
     game-name: MyGame
     platform-name: Linux x86_64
 ```
 
-Complete usage (for example usage visit [blazium-engine/project-tictactoe](https://github.com/blazium-engine/project-tictactoe) or [blazium-engine/blazium-project-autobuild](https://github.com/blazium-engine/blazium-project-autobuild)):
+Complete usage (for example usage visit [blazium-games/project-tictactoe](https://github.com/blazium-games/project-tictactoe) or [blazium-games/blazium-project-autobuild](https://github.com/blazium-games/blazium-project-autobuild)):
 
 ```yml
 env:
@@ -43,7 +43,7 @@ jobs:
           fetch-depth: 0
 
       - name: Build Game
-        uses: blazium-engine/export-blazium-game@master
+        uses: blazium-games/export-blazium-game@master
         with:
           blazium-version: latest
           game-name: ${{ env.GAME_NAME }}
@@ -67,7 +67,7 @@ If you want to build for steam, you need to send `steam-app-id` and `store-name`
 
 ```yml
 - name: Build Game Steam
-  uses: blazium-engine/export-blazium-game@master
+  uses: blazium-games/export-blazium-game@master
   with:
     game-name: MyGame
     platform-name: Linux x86_64
